@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Fish Control",
+  "description": "A dashboard to monitor and control key parameters like pH and temperature in a fish farming pond. It features real-time data visualization, alerts for out-of-range values, data logging, and a sensor simulation mode for testing.",
+  "requestFramePermissions": []
+}
